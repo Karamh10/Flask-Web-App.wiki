@@ -11,5 +11,10 @@ Finish Database Design by 3/23
 
 Finish Database implementation by 4/25
 
+## Initial Draft of Diagram
+![](https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2a/diagram.pdf)
+
 ## Use Case Diagram
 ![](https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/Supply%20Diagram.drawio.png)
+
+
