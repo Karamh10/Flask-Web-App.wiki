@@ -23,4 +23,6 @@ https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/ACC311_CSC315%
 ## Quad Chart
 https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/Quad.pdf
 
+[ACC311_CSC315 Project Specifications (2)](doc/2b/ACC311_CSC315 Project Specifications (2).pdf "helol world")
+
 
