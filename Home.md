@@ -20,4 +20,7 @@ https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2a/diagram.pdf
 ## Project Specification Document
 https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/ACC311_CSC315%20Project%20Specifications.pdf
 
+## Quad Chart
+https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/Quad.pdf
+
 
