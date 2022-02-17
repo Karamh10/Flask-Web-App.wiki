@@ -14,10 +14,13 @@ Finish Database implementation by 4/25
 ## Initial Draft of Diagram
 https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2a/diagram.pdf
 
+## Project Specification Document (2a)
+https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2a/ACC311_CSC315%20Project%20Specifications%20(1).pdf
+
 ## Use Case Diagram
 ![](https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/Supply%20Diagram.drawio.png)
 
-## Project Specification Document
+## Project Specification Document (2b)
 https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/ACC311_CSC315%20Project%20Specifications%20(2).pdf
 
 ## Quad Chart
