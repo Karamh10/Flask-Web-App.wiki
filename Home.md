@@ -2,3 +2,11 @@
 ## CAB Project 01-6
 
 Welcome to our CAB Energy Supply project. This project aims to track the energy supply used by the College of New Jersey. The college utilizes both on-grid and off-grid power. The goal of this project is to create a tool that utilizes a database to help college officials decide what percentage of power to draw from on-grid sources and how much power to draw from off-grid sources.
+
+##Milestones
+
+Finish ER Diagram by 3/6
+
+Finish Database Design by 3/23
+
+Finish Database implementation by 4/25
