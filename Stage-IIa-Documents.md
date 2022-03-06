@@ -1,7 +1,7 @@
 This page contains all documents for Stage IIa.
 
 ## Project Specifications
-![specifications](/doc/2a/ACC311_CSC315%20Project%20Specifications%20(1).pdf)
+![specifications](/main/doc/2a/ACC311_CSC315%20Project%20Specifications%20(1).pdf)
 
 
 ## Energy Supply Proposal
