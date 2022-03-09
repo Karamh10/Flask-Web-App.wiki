@@ -20,6 +20,12 @@ https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2a/ACC311_CSC315%
 ## Use Case Diagram
 ![](https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/Supply%20Diagram.drawio.png)
 
+## ER Diagram
+![](https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/3/ER.PNG)
+
+## Relational Schema
+![](https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/3/Stage%20III%20Energy%20Supply%20Project%20Schema.drawio.png)
+
 ## Project Specification Document (2b)
 https://github.com/TCNJ-degoodj/cab-project-01-6/blob/main/doc/2b/ACC311_CSC315%20Project%20Specifications%20(2).pdf
 
